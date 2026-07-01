@@ -23,7 +23,7 @@ Currently, this extension can be installed manually as an unpacked extension.
 
 1.  Clone this repository or download the source code as a ZIP file.
     ```bash
-    git clone https://github.com/yourusername/Focus-Safe-Input-Filter.git
+    git clone https://github.com/yourusername/Focus-Safe.git
     ```
 2.  Open Google Chrome and navigate to `chrome://extensions/`.
 3.  Enable **Developer mode** by toggling the switch in the top right corner.
