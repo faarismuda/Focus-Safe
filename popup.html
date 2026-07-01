@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Focus-Safe Input Filter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Focus-Safe</h1>
+      <label class="switch toggle-master">
+        <input type="checkbox" id="master-toggle" checked>
+        <span class="slider round"></span>
+      </label>
+    </header>
+
+    <div class="status-indicator">
+      <span class="status-dot" id="status-dot"></span>
+      <span id="status-text">Extension Enabled</span>
+    </div>
+
+    <hr>
+
+    <h2>Block Keys:</h2>
+    <div class="key-list">
+      
+      <div class="key-item">
+        <span class="key-label">Tab</span>
+        <label class="switch">
+          <input type="checkbox" id="toggle-tab" data-key="Tab" checked>
+          <span class="slider round"></span>
+        </label>
+      </div>
+
+      <div class="key-item">
+        <span class="key-label">Print Screen</span>
+        <label class="switch">
+          <input type="checkbox" id="toggle-printscreen" data-key="PrintScreen" checked>
+          <span class="slider round"></span>
+        </label>
+      </div>
+
+      <div class="key-item">
+        <span class="key-label">Shift</span>
+        <label class="switch">
+          <input type="checkbox" id="toggle-shift" data-key="Shift" checked>
+          <span class="slider round"></span>
+        </label>
+      </div>
+
+      <div class="key-item">
+        <span class="key-label">Ctrl (Control)</span>
+        <label class="switch">
+          <input type="checkbox" id="toggle-ctrl" data-key="Control" checked>
+          <span class="slider round"></span>
+        </label>
+      </div>
+
+      <div class="key-item">
+        <span class="key-label">Alt</span>
+        <label class="switch">
+          <input type="checkbox" id="toggle-alt" data-key="Alt" checked>
+          <span class="slider round"></span>
+        </label>
+      </div>
+
+      <div class="key-item">
+        <span class="key-label">Win / Cmd (Meta)</span>
+        <label class="switch">
+          <input type="checkbox" id="toggle-meta" data-key="Meta" checked>
+          <span class="slider round"></span>
+        </label>
+      </div>
+    </div>
+
+    <hr>
+    <h2>Custom Blocks:</h2>
+    <div class="custom-inputs">
+      <div class="input-group">
+        <label for="custom-letters">Letters (e.g. a;b;c)</label>
+        <input type="text" id="custom-letters" placeholder="a; b; c">
+      </div>
+      <div class="input-group">
+        <label for="custom-numbers">Numbers (e.g. 1;2;3)</label>
+        <input type="text" id="custom-numbers" placeholder="1; 2; 3">
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

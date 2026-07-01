@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Focus-Safe Input Filter",
+  "version": "1.1",
+  "description": "Block specific modifier keys to prevent detection by website scripts.",
+  "permissions": [
+    "scripting",
+    "activeTab",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
